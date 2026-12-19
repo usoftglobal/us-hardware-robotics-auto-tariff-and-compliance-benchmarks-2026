@@ -1,0 +1,23 @@
+slug,name,system,soc_code,ice_only,ev_compatible,book_hours_low,book_hours_high,aftermarket_parts_low_usd,aftermarket_parts_high_usd,oem_parts_low_usd,oem_parts_high_usd,canonical_url
+brake-pad-replacement,Brake Pad Replacement,Brakes,49-3023,False,True,1,1.5,45,120,85,190,https://vinspecscheck.com/repair-costs
+timing-belt-replacement,Timing Belt Replacement,Engine,49-3023,True,False,3.5,6,130,320,210,460,https://vinspecscheck.com/repair-costs
+alternator-replacement,Alternator Replacement,Electrical,49-3023,True,False,1.5,2.5,150,360,280,620,https://vinspecscheck.com/repair-costs
+windshield-replacement,Windshield Replacement,Glass/ADAS,49-3022,False,True,1.5,2.5,160,380,420,950,https://vinspecscheck.com/repair-costs
+transmission-replacement,Transmission Replacement,Powertrain,49-3023,False,True,8,14,2400,4200,3800,6500,https://vinspecscheck.com/repair-costs
+catalytic-converter-replacement,Catalytic Converter Replacement,Emissions,49-3023,True,False,1.5,2.5,240,950,1100,2400,https://vinspecscheck.com/repair-costs
+ac-compressor-replacement,AC Compressor Replacement,HVAC,49-3023,False,True,2,3.5,210,460,420,890,https://vinspecscheck.com/repair-costs
+head-gasket-replacement,Head Gasket Replacement,Engine,49-3023,True,False,10,18,180,420,320,680,https://vinspecscheck.com/repair-costs
+starter-replacement,Starter Replacement,Electrical,49-3023,True,False,1.2,2.5,110,280,220,490,https://vinspecscheck.com/repair-costs
+water-pump-replacement,Water Pump Replacement,Cooling,49-3023,True,False,2.5,4.5,85,240,160,420,https://vinspecscheck.com/repair-costs
+spark-plug-replacement,Spark Plug Replacement,Ignition,49-3023,True,False,1,3,35,110,60,180,https://vinspecscheck.com/repair-costs
+wheel-bearing-replacement,Wheel Bearing Replacement,Chassis,49-3023,False,True,1.5,2.5,65,180,140,340,https://vinspecscheck.com/repair-costs
+radiator-replacement,Radiator Replacement,Cooling,49-3023,True,False,2.5,4,130,340,280,650,https://vinspecscheck.com/repair-costs
+fuel-pump-replacement,Fuel Pump Replacement,Fuel,49-3023,True,False,2,3.5,140,380,320,720,https://vinspecscheck.com/repair-costs
+clutch-replacement,Clutch Replacement,Drivetrain,49-3023,True,False,5,8.5,220,580,450,1050,https://vinspecscheck.com/repair-costs
+struts-shocks-replacement,Struts & Shocks Replacement,Suspension,49-3023,False,True,2,3.5,180,460,380,920,https://vinspecscheck.com/repair-costs
+cv-axle-replacement,CV Axle Replacement,Drivetrain,49-3023,False,True,1.5,2.5,85,220,280,650,https://vinspecscheck.com/repair-costs
+battery-replacement,Car Battery Replacement (12V),Electrical,49-3023,False,True,0.4,0.8,140,290,210,420,https://vinspecscheck.com/repair-costs
+serpentine-belt-replacement,Serpentine Belt Replacement,Engine,49-3023,True,False,0.6,1.2,25,65,45,110,https://vinspecscheck.com/repair-costs
+tie-rod-replacement,Tie Rod End Replacement,Steering,49-3023,False,True,1,1.8,35,95,75,190,https://vinspecscheck.com/repair-costs
+timing-chain-replacement,Timing Chain Replacement,Engine,49-3023,True,False,8,14,220,550,480,1150,https://vinspecscheck.com/repair-costs
+oxygen-sensor-replacement,Oxygen (O2) Sensor Replacement,Emissions,49-3023,True,False,0.8,1.5,45,140,110,260,https://vinspecscheck.com/repair-costs

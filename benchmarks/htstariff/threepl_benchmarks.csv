@@ -1,0 +1,7 @@
+slug,name,receiving_fee_per_pallet_usd,storage_per_pallet_month_usd,pick_pack_first_unit_usd,pick_pack_additional_unit_usd,monthly_minimum_usd,canonical_url
+shipbob,ShipBob,35,40,3.5,0.75,275,https://htstariff.com/
+shipmonk,ShipMonk,35,35,3,0.65,250,https://htstariff.com/
+red-stag,Red Stag Fulfillment,15,25,5.25,0.9,300,https://htstariff.com/
+amazon-fba,Amazon FBA / MCF,15,32,4.25,1.25,39.99,https://htstariff.com/
+flexport,Flexport Fulfillment,30,38,3.65,0.8,0,https://htstariff.com/
+warehut,Warehut,20,28,2.75,0.55,0,https://htstariff.com/

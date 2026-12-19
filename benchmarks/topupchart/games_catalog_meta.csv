@@ -1,0 +1,46 @@
+slug,name,publisher,category,is_gift_card,currency_name,unit_label,uid_required,canonical_url
+genshin-impact,Genshin Impact,HoYoverse,gacha-rpg,False,Genesis Crystals,100 Crystals,True,https://topupchart.com/games/genshin-impact
+honkai-star-rail,Honkai: Star Rail,HoYoverse,gacha-rpg,False,Oneiric Shards,100 Shards,True,https://topupchart.com/games/honkai-star-rail
+wuthering-waves,Wuthering Waves,Kuro Games,gacha-rpg,False,Lunites,100 Lunites,True,https://topupchart.com/games/wuthering-waves
+zenless-zone-zero,Zenless Zone Zero,HoYoverse,gacha-rpg,False,Monochromes,100 Monochromes,True,https://topupchart.com/games/zenless-zone-zero
+fortnite,Fortnite,Epic Games,battle-royale-fps,True,V-Bucks,"1,000 V-Bucks",False,https://topupchart.com/games/fortnite
+roblox,Roblox,Roblox Corporation,moba-sandbox,True,Robux,"1,000 Robux",False,https://topupchart.com/games/roblox
+valorant,Valorant,Riot Games,battle-royale-fps,False,VP,"1,000 VP",False,https://topupchart.com/games/valorant
+pubg-mobile,PUBG Mobile,Krafton / Tencent,battle-royale-fps,False,UC,100 UC,True,https://topupchart.com/games/pubg-mobile
+mobile-legends,Mobile Legends: Bang Bang,Moonton,moba-sandbox,False,Diamonds,100 Diamonds,True,https://topupchart.com/games/mobile-legends
+free-fire,Garena Free Fire,Garena,battle-royale-fps,False,Diamonds,100 Diamonds,True,https://topupchart.com/games/free-fire
+steam,Steam Wallet,Valve,gift-card,True,Steam Wallet USD,$10 Face Value,False,https://topupchart.com/games/steam
+playstation,PlayStation Store (PSN),Sony Interactive Entertainment,gift-card,True,PSN Wallet USD,$10 Face Value,False,https://topupchart.com/games/playstation
+xbox,Xbox Digital Gift Cards,Microsoft,gift-card,True,Xbox / Microsoft USD,$10 Face Value,False,https://topupchart.com/games/xbox
+nintendo-eshop,Nintendo eShop,Nintendo,gift-card,True,eShop Credit USD,$10 Face Value,False,https://topupchart.com/games/nintendo-eshop
+gta-online,GTA Online,Rockstar Games,battle-royale-fps,True,GTA$ Shark Cards,1M GTA$,False,https://topupchart.com/games/gta-online
+call-of-duty-mobile,Call of Duty: Mobile,Activision,battle-royale-fps,False,COD Points (CP),100 CP,True,https://topupchart.com/games/call-of-duty-mobile
+call-of-duty-warzone,Call of Duty: Warzone & Black Ops,Activision,battle-royale-fps,True,COD Points (CP),100 CP,False,https://topupchart.com/games/call-of-duty-warzone
+ea-sports-fc,EA Sports FC 26,EA Sports,moba-sandbox,True,FC Points,"1,000 FP",False,https://topupchart.com/games/ea-sports-fc
+apex-legends,Apex Legends,Electronic Arts,battle-royale-fps,True,Apex Coins,"1,000 Coins",False,https://topupchart.com/games/apex-legends
+marvel-rivals,Marvel Rivals,NetEase Games,battle-royale-fps,False,Lattices,100 Lattices,True,https://topupchart.com/games/marvel-rivals
+league-of-legends,League of Legends,Riot Games,moba-sandbox,False,Riot Points (RP),"1,000 RP",False,https://topupchart.com/games/league-of-legends
+brawl-stars,Brawl Stars,Supercell,moba-sandbox,False,Gems,100 Gems,True,https://topupchart.com/games/brawl-stars
+clash-of-clans,Clash of Clans,Supercell,moba-sandbox,False,Gems,"1,000 Gems",True,https://topupchart.com/games/clash-of-clans
+clash-royale,Clash Royale,Supercell,moba-sandbox,False,Gems,"1,000 Gems",True,https://topupchart.com/games/clash-royale
+whiteout-survival,Whiteout Survival,Century Games,gacha-rpg,False,Frost Stars,100 Frost Stars,True,https://topupchart.com/games/whiteout-survival
+last-war-survival,Last War: Survival,FirstFun,gacha-rpg,False,Gold Bricks,100 Gold Bricks,True,https://topupchart.com/games/last-war-survival
+nikke,GODDESS OF VICTORY: NIKKE,Level Infinite / Shift Up,gacha-rpg,False,Gems,100 Gems,True,https://topupchart.com/games/nikke
+honor-of-kings,Honor of Kings,Level Infinite,moba-sandbox,False,Tokens,100 Tokens,True,https://topupchart.com/games/honor-of-kings
+apple-app-store,Apple App Store & iTunes,Apple,gift-card,True,Apple Account USD,$10 Face Value,False,https://topupchart.com/games/apple-app-store
+google-play,Google Play,Google,gift-card,True,Google Play USD,$10 Face Value,False,https://topupchart.com/games/google-play
+love-and-deepspace,Love and Deepspace,Infold Games,gacha-rpg,False,Crystals,100 Crystals,True,https://topupchart.com/games/love-and-deepspace
+arknights,Arknights,Yostar / Hypergryph,gacha-rpg,False,Originite Prime,10 Originite Prime,True,https://topupchart.com/games/arknights
+reverse-1999,Reverse: 1999,Bluepoch,gacha-rpg,False,Crystal Drops,100 Crystal Drops,True,https://topupchart.com/games/reverse-1999
+solo-leveling-arise,Solo Leveling: ARISE,Netmarble,gacha-rpg,False,Diamonds,100 Diamonds,True,https://topupchart.com/games/solo-leveling-arise
+afk-journey,AFK Journey,Farlight / Lilith Games,gacha-rpg,False,Dragon Crystals,100 Dragon Crystals,True,https://topupchart.com/games/afk-journey
+rise-of-kingdoms,Rise of Kingdoms,Lilith Games,gacha-rpg,False,Gems,"1,000 Gems",True,https://topupchart.com/games/rise-of-kingdoms
+state-of-survival,State of Survival,FunPlus,gacha-rpg,False,Biocaps,"1,000 Biocaps",True,https://topupchart.com/games/state-of-survival
+diablo-immortal,Diablo Immortal,Blizzard Entertainment,gacha-rpg,False,Eternal Orbs,100 Orbs,True,https://topupchart.com/games/diablo-immortal
+delta-force,Delta Force,Team Jade / Level Infinite,battle-royale-fps,False,Delta Coins,100 Delta Coins,True,https://topupchart.com/games/delta-force
+fc-mobile,EA Sports FC Mobile,EA Sports,moba-sandbox,False,FC Points,100 FC Points,True,https://topupchart.com/games/fc-mobile
+dead-by-daylight,Dead by Daylight,Behaviour Interactive,battle-royale-fps,False,Auric Cells,100 Auric Cells,False,https://topupchart.com/games/dead-by-daylight
+discord-nitro,Discord Nitro,Discord,gift-card,True,Discord Nitro USD,$10 Face Value,False,https://topupchart.com/games/discord-nitro
+arena-breakout-infinite,Arena Breakout: Infinite,MoreFun Studios / Level Infinite,battle-royale-fps,False,Bonds,100 Bonds,True,https://topupchart.com/games/arena-breakout-infinite
+punishing-gray-raven,Punishing: Gray Raven,Kuro Games,gacha-rpg,False,Rainbow Cards,10 Rainbow Cards,True,https://topupchart.com/games/punishing-gray-raven
+identity-v,Identity V,NetEase Games,moba-sandbox,False,Echoes,100 Echoes,True,https://topupchart.com/games/identity-v

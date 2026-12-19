@@ -1,0 +1,35 @@
+id,name,vendor,context_window,max_output,input_per_1m_usd,output_per_1m_usd,cache_read_per_1m_usd,supports_vision,supports_reasoning,canonical_url
+claude-fable-5-2,Claude Fable 5.2,Anthropic,1000000,128000,8,40,0.2,True,True,https://llmbucket.com/models/claude-fable-5-2
+claude-opus-5-5,Claude Opus 5.5,Anthropic,1000000,128000,4,20,0.2,True,True,https://llmbucket.com/models/claude-opus-5-5
+claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,1000000,128000,2,10,0.1,True,True,https://llmbucket.com/models/claude-sonnet-5-5
+claude-haiku-5-5,Claude Haiku 5.5,Anthropic,1000000,128000,0.1,0.5,0.01,True,True,https://llmbucket.com/models/claude-haiku-5-5
+claude-opus-4-8,Claude Opus 4.8,Anthropic,1000000,128000,5,25,0.5,True,True,https://llmbucket.com/models/claude-opus-4-8
+claude-sonnet-4-6,Claude Sonnet 4.6,Anthropic,1000000,128000,3,15,0.3,True,True,https://llmbucket.com/models/claude-sonnet-4-6
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,1050000,128000,8,40,0.4,True,True,https://llmbucket.com/models/gpt-6-3-astra
+gpt-6-2-astra,GPT-6.2 Astra,OpenAI,1050000,128000,8,40,0.4,True,True,https://llmbucket.com/models/gpt-6-2-astra
+gpt-6-2-sol,GPT-6.2 Sol,OpenAI,1050000,128000,2,10,0.1,True,True,https://llmbucket.com/models/gpt-6-2-sol
+gpt-6-1-terra,GPT-6.1 Terra,OpenAI,1050000,128000,1,5,0.05,True,True,https://llmbucket.com/models/gpt-6-1-terra
+gpt-6-luna,GPT-6 Luna,OpenAI,1050000,128000,0.1,0.5,0.01,True,True,https://llmbucket.com/models/gpt-6-luna
+gpt-5-6-sol,GPT-5.6 Sol,OpenAI,1050000,128000,5,30,0.55,True,True,https://llmbucket.com/models/gpt-5-6-sol
+gpt-5-4,GPT-5.4,OpenAI,1050000,128000,2.5,15,0.25,True,True,https://llmbucket.com/models/gpt-5-4
+gpt-5-4-mini,GPT-5.4 Mini,OpenAI,400000,128000,0.75,4.5,0.075,True,True,https://llmbucket.com/models/gpt-5-4-mini
+gpt-5-4-nano,GPT-5.4 Nano,OpenAI,400000,128000,0.2,1.25,0.02,True,True,https://llmbucket.com/models/gpt-5-4-nano
+gemini-4-neon,Gemini 4 Neon,Google,1048576,943718,3,15,0.15,True,True,https://llmbucket.com/models/gemini-4-neon
+gemini-4-argon,Gemini 4 Argon,Google,1048576,943718,4,20,0.2,True,True,https://llmbucket.com/models/gemini-4-argon
+gemini-4-carbon,Gemini 4 Carbon,Google,1048576,943718,4,20,0.2,True,True,https://llmbucket.com/models/gemini-4-carbon
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1048576,943718,1.5,7.5,0.075,True,True,https://llmbucket.com/models/gemini-4-hydrogen
+gemini-3-8-flash,Gemini 3.8 Flash,Google,1048576,65536,0.75,3.75,0.0825,True,True,https://llmbucket.com/models/gemini-3-8-flash
+gemini-3-5-flash-lite,Gemini 3.5 Flash Lite,Google,1048576,65536,0.3,2.5,0.03,True,True,https://llmbucket.com/models/gemini-3-5-flash-lite
+deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,1048576,393216,0.89,1.5069,0.2,False,True,https://llmbucket.com/models/deepseek-v4-pro
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,1048576,393216,0.15,0.6,0.003,True,True,https://llmbucket.com/models/deepseek-v4-1-flash
+grok-4-7,Grok 4.7,xAI,500000,450000,2,6,0.5,True,True,https://llmbucket.com/models/grok-4-7
+grok-4-20,Grok 4.20,xAI,2000000,1800000,1.25,2.5,0.2,True,True,https://llmbucket.com/models/grok-4-20
+qwen4-max,Qwen4 Max,Qwen,1000000,131072,1.425,4.275,0.0713,True,True,https://llmbucket.com/models/qwen4-max
+qwen3-8-flash,Qwen3.8 Flash,Qwen,1000000,131072,0.15,0.5071,0.016,True,True,https://llmbucket.com/models/qwen3-8-flash
+mistral-large-4,Mistral Large 4,Mistral,1048576,262144,0.7,2.1,0.07,True,True,https://llmbucket.com/models/mistral-large-4
+mistral-small-4,Mistral Small 4,Mistral,262144,209715,0.15,0.6,0.015,True,True,https://llmbucket.com/models/mistral-small-4
+llama-4-maverick,Llama 4 Maverick,Meta,524288,32768,0.35,1,0.17,True,False,https://llmbucket.com/models/llama-4-maverick
+llama-4-scout,Llama 4 Scout,Meta,1310720,16384,0.1,0.3,,True,False,https://llmbucket.com/models/llama-4-scout
+kimi-k3-1-pro,Kimi K3.1 Pro,Moonshot,1048576,693000,2,10,0.18,True,True,https://llmbucket.com/models/kimi-k3-1-pro
+minimax-m3-1-flash,MiniMax M3.1 Flash,MiniMax,1048576,524288,0.075,0.3,0.0075,True,True,https://llmbucket.com/models/minimax-m3-1-flash
+glm-5-3,GLM 5.3,Z.ai,1048576,943718,1.4,4.4,0.0689,False,True,https://llmbucket.com/models/glm-5-3

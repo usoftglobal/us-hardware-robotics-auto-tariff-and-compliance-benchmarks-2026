@@ -1,0 +1,37 @@
+slug,name,country,parent_group,segment,wmi_prefixes,canonical_url
+toyota,Toyota,Japan / United States,Toyota Motor Corporation,Mainstream / Hybrid Leader,4T1|JT2 / JTD / JTE|2T3|5TD / 5TF|3TM / 3TY,https://vinspecscheck.com/makes/toyota
+honda,Honda,Japan / United States,"Honda Motor Co., Ltd.",Mainstream Compact & Family,1HG|2HK / 2HG|5FN / 5J6|JHM|3HG / 3CZ,https://vinspecscheck.com/makes/honda
+ford,Ford,United States,Ford Motor Company,"Full-Size Trucks, SUVs & Fleet",1FT|1FM|1FA|3FA / 3FM|2FM,https://vinspecscheck.com/makes/ford
+chevrolet,Chevrolet,United States,General Motors,"Trucks, SUVs & Mainstream",1GC|1GN|1G1|3GC / 3GN|2GN,https://vinspecscheck.com/makes/chevrolet
+bmw,BMW,Germany / United States,BMW Group,Luxury Performance,WBA|5UX|WBS|3MW,https://vinspecscheck.com/makes/bmw
+mercedes-benz,Mercedes-Benz,Germany / United States,Mercedes-Benz Group AG,Luxury,WDD / W1K|4JG|WDC / W1N|WD3 / W1V,https://vinspecscheck.com/makes/mercedes-benz
+subaru,Subaru,Japan / United States,Subaru Corporation,AWD Crossover & Wagon,4S4|4S3|JF2|JF1,https://vinspecscheck.com/makes/subaru
+nissan,Nissan,Japan / United States,"Nissan Motor Co., Ltd.",Mainstream,1N4|5N1|1N6|3N1|JN1 / JN8,https://vinspecscheck.com/makes/nissan
+hyundai,Hyundai,South Korea / United States,Hyundai Motor Group,Mainstream & EV,5NP|5NM|KMH|KM8,https://vinspecscheck.com/makes/hyundai
+kia,Kia,South Korea / United States,Hyundai Motor Group,Mainstream & EV,5XY|5XX|KND|3KP,https://vinspecscheck.com/makes/kia
+jeep,Jeep,United States,Stellantis,Off-Road & SUV,1C4|3C4|ZAC,https://vinspecscheck.com/makes/jeep
+ram,Ram,United States,Stellantis,Pickup Trucks & Commercial Vans,1C6|3C6|3C7|3C6TR,https://vinspecscheck.com/makes/ram
+gmc,GMC,United States,General Motors,Premium Trucks & SUVs,1GT|1GK|3GT / 3GK,https://vinspecscheck.com/makes/gmc
+dodge,Dodge,United States,Stellantis,Performance & Family SUV,2C3|1C4|ZAC,https://vinspecscheck.com/makes/dodge
+tesla,Tesla,United States,"Tesla, Inc.",Electric Vehicles,5YJ|7SA|7G2,https://vinspecscheck.com/makes/tesla
+volkswagen,Volkswagen,Germany / Mexico / United States,Volkswagen Group,Mainstream European,1VW / 1V2|3VW / 3VV|WVW / WVG,https://vinspecscheck.com/makes/volkswagen
+audi,Audi,Germany / Mexico,Volkswagen Group,Luxury,WAU|WA1|WU1 / WUA,https://vinspecscheck.com/makes/audi
+lexus,Lexus,Japan / Canada / United States,Toyota Motor Corporation,Luxury,JTJ / JTH|2T2|58A,https://vinspecscheck.com/makes/lexus
+mazda,Mazda,Japan / Mexico / United States,Mazda Motor Corporation,Mainstream Near-Premium,JM3|JM1|7MM|3MZ / 3MV,https://vinspecscheck.com/makes/mazda
+volvo,Volvo,Sweden / United States / Belgium,Volvo Car Corporation,Luxury Safety,YV4|YV1|7JR|LYV,https://vinspecscheck.com/makes/volvo
+porsche,Porsche,Germany / Slovakia,Volkswagen Group,Luxury Sports & Performance,WP0|WP1,https://vinspecscheck.com/makes/porsche
+acura,Acura,United States / Japan,"Honda Motor Co., Ltd.",Premium / Luxury,5J8|19U|JH4,https://vinspecscheck.com/makes/acura
+infiniti,Infiniti,Japan / United States / Mexico,"Nissan Motor Co., Ltd.",Luxury,5N1|JN1 / JN8|3PC,https://vinspecscheck.com/makes/infiniti
+buick,Buick,United States / South Korea / China,General Motors,Near-Luxury Crossover,5GA|KL4|LRB|1G4,https://vinspecscheck.com/makes/buick
+cadillac,Cadillac,United States,General Motors,American Luxury,1GY|1G6,https://vinspecscheck.com/makes/cadillac
+chrysler,Chrysler,Canada / United States,Stellantis,Minivan & Sedan,2C4|2C3,https://vinspecscheck.com/makes/chrysler
+lincoln,Lincoln,United States / China,Ford Motor Company,American Luxury,5LM|2LM|5L1,https://vinspecscheck.com/makes/lincoln
+land-rover,Land Rover,United Kingdom / Slovakia,Jaguar Land Rover (Tata Motors),Luxury Off-Road SUV,SAL,https://vinspecscheck.com/makes/land-rover
+mini,Mini,United Kingdom / Netherlands / Germany,BMW Group,Premium Subcompact,WMW,https://vinspecscheck.com/makes/mini
+rivian,Rivian,United States,"Rivian Automotive, Inc.",Electric Adventure Trucks & SUVs,7PD|7FC,https://vinspecscheck.com/makes/rivian
+genesis,Genesis,South Korea / United States,Hyundai Motor Group,Luxury Sedan & SUV,KMT|5NM,https://vinspecscheck.com/makes/genesis
+mitsubishi,Mitsubishi,Japan / Thailand,Mitsubishi Motors Corporation,Value Compact & PHEV Crossover,JA4|JA3|ML3,https://vinspecscheck.com/makes/mitsubishi
+jaguar,Jaguar,United Kingdom / Austria,Jaguar Land Rover (Tata Motors),British Luxury & Performance,SAD|SAJ,https://vinspecscheck.com/makes/jaguar
+alfa-romeo,Alfa Romeo,Italy,Stellantis,Italian Luxury Sports,ZAR,https://vinspecscheck.com/makes/alfa-romeo
+polestar,Polestar,Sweden / China / United States,Polestar Automotive (Geely / Volvo),Electric Performance,LPS|YSM,https://vinspecscheck.com/makes/polestar
+fiat,Fiat,Italy / Mexico / Poland,Stellantis,Urban Subcompact & EV,ZFA|3C3|JC1,https://vinspecscheck.com/makes/fiat

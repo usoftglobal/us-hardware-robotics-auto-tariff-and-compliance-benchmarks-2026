@@ -1,0 +1,17 @@
+slug,name,safety_tier,safety_label,is_official_benchmark,uid_only_guaranteed,requires_account_login,typical_discount_range,delivery_speed,canonical_url
+official-store,Official Store,official-store,Official Store Benchmark,True,True,False,0% (MSRP Benchmark),Instant,https://topupchart.com/platforms
+lootbar,LootBar,verified-uid,Verified UID-Only,False,True,False,12%–18% off official USD,1–5 minutes,https://topupchart.com/platforms
+ldshop,LDShop,verified-uid,Verified UID-Only,False,True,False,11%–17% off official USD,2–8 minutes,https://topupchart.com/platforms
+codashop,Codashop,official-partner,Official Partner,False,True,False,0%–5% promo / MSRP,Instant (< 30 seconds),https://topupchart.com/platforms
+seagm,SEAGM,official-partner,Official Partner,False,True,False,3%–10% off official USD,Instant – 5 minutes,https://topupchart.com/platforms
+razer-gold,Razer Gold,official-partner,Official Partner,False,True,False,0%–3% direct + ~3%–5% Razer Silver rebate,Instant,https://topupchart.com/platforms
+midasbuy,Midasbuy,official-partner,Official Partner,False,True,False,0%–4% + extra bonus currency per pack,Instant,https://topupchart.com/platforms
+eneba,Eneba,marketplace,Marketplace — Check Seller,False,True,False,4%–12% listed (1%–7% net after fee),Instant code delivery,https://topupchart.com/platforms
+g2a,G2A,marketplace,Marketplace — Check Seller,False,True,False,3%–10% listed (0%–5% net after fee),Instant code delivery,https://topupchart.com/platforms
+gamivo,GAMIVO,marketplace,Marketplace — Check Seller,False,True,False,"4%–18% listed on eShop, PSN & Discord Nitro",Instant code delivery,https://topupchart.com/platforms
+target,Target (Circle Card),official-partner,Official US Retailer,False,True,False,5% off everyday w/ Circle Card (0% fee),15 min – 4 hours (email),https://topupchart.com/platforms
+costco,Costco Members,official-partner,Official Wholesale,False,True,False,~10% off $50–$100 console & Roblox bundles,15 min – 2 hours (email),https://topupchart.com/platforms
+startselect,Startselect,official-partner,Official Partner,False,True,False,"0% (Official MSRP, 0% US card fee)",Instant (< 1 minute),https://topupchart.com/platforms
+bitrefill,Bitrefill,official-partner,Global & Crypto,False,True,False,"0% (Face value, 0% checkout fee)",Instant,https://topupchart.com/platforms
+offgamers,OffGamers,official-partner,Authorized Store,False,True,False,2%–7% off official USD,Instant – 5 minutes,https://topupchart.com/platforms
+dundle,Dundle,official-partner,Global Code Store,False,True,False,Face value + ~3.5%–4.5% service fee,Instant (on-screen & email),https://topupchart.com/platforms
